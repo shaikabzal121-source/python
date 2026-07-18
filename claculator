@@ -1,1 +1,17 @@
-print("hii")
+print("start calculator")
+a=int(input("enter number :"))
+b=int(input("enter number:"))
+c=input("enter (+,-,*,/,%):")
+if c=="+":
+    print(a+b)
+elif c=="-":
+    print(a-b)
+elif c=="*":
+    print(a*b)
+elif c=="/":
+    print(a/b)
+elif c=="%":
+    print(a%b)
+else:
+    print("invalid")
+    
